@@ -1,2 +1,2 @@
 # Cereal-trait-plasticity-and-weed-suppression-in-cereal-legume-intercrops---data-and-analysis
-Data and data analyses on cereal trait plasticity and weed suppression in cereal-legume intercrops.
+Additional data and data analyses on the quantification of cereal trait plasticity and weed suppression in cereal-legume intercropping systems, accompanying a paper currently accepted for publication, with a preprint version at doi:10.64898/2026.04.01.715874. Raw data used in the analyses can be found at doi:10.17026/LS/1N9E5E.
